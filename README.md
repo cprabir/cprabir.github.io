@@ -4,7 +4,7 @@
 
 ### Installation
 ```bash
-cd /Users/p0c02n8/my-app/mypage
+cd ~/my-app/mypage
 npm install
 ```
 
