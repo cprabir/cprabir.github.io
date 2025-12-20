@@ -1,0 +1,20 @@
+{
+  "name": "api-access-testing",
+  "version": "1.0.0",
+  "description": "Generic API Access Validation Testing - OAuth2 with Playwright",
+  "main": "tests/api-access.spec.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:debug": "playwright test --debug",
+    "test:headed": "playwright test --headed"
+  },
+  "keywords": ["playwright", "api-testing", "oauth2"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
