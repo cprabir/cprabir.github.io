@@ -80,23 +80,23 @@ npm run test:headed
 ## 📝 Sample Providers Included
 
 ### 1. Salesforce CRM
-**Token URL**: https://login.salesforce.com/services/oauth2/token  
+**Token URL**: https://login.xyz.com/services/oauth2/token  
 **APIs**: GetAccounts (View), CreateAccount (Full), DeleteAccount (Full), GetContacts (No Access)
 
 ### 2. SAP SuccessFactors
-**Token URL**: https://api.sap.com/oauth2/authorize  
+**Token URL**: https://api.sample.com/oauth2/authorize  
 **APIs**: GetEmployees (View), UpdateEmployee (Full), GetPerformanceReview (View), DeleteEmployee (No Access)
 
 ### 3. Microsoft Dynamics 365
-**Token URL**: https://login.microsoftonline.com/common/oauth2/v2.0/token  
+**Token URL**: https://login.dummy.com/common/oauth2/v2.0/token  
 **APIs**: GetContacts (View), CreateContact (Full), UpdateContact (Full), GetLeads (No Access)
 
 ### 4. Oracle Cloud ERP
-**Token URL**: https://identity.oraclecloud.com/oauth2/v1/token  
+**Token URL**: https://identity.opensample.com/oauth2/v1/token  
 **APIs**: GetPurchaseOrders (View), CreatePurchaseOrder (Full), ApprovePurchaseOrder (Full), GetSuppliers (No Access)
 
 ### 5. Workday HCM
-**Token URL**: https://wd2-impl-services1.workday.com/ccx/oauth2/token  
+**Token URL**: https://wd2-impl-services1.sample.com/ccx/oauth2/token  
 **APIs**: GetWorkers (View), CreateWorker (Full), UpdateWorker (Full), GetPayroll (No Access)
 
 ---
